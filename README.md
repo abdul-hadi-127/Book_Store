@@ -26,9 +26,9 @@ The owner can save new books, search a book and shows list of books for costumer
 
 ### Example Output
 1. minu
-![minu page](minu.png)
+![minu page](minu.PNG)
 2. save new books
-![save books](save.png)
+![save books](save.PNG)
 
 ## Concept Practiced
 - Classes and Objects
