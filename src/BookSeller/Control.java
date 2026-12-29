@@ -5,7 +5,7 @@ public class Control {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		System.out.println("WELCOME TO THE JAWAN LIBRARY");
+		System.out.println("WELCOME TO THE JAWAN BOOK STORE");
 		minu();
 		
 	} // main method
